@@ -1,0 +1,4 @@
+brand1
+category
+mfgr
+partkey

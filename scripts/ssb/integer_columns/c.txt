@@ -1,0 +1,3 @@
+custkey
+nation
+region

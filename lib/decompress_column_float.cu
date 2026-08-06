@@ -1,0 +1,8 @@
+#include "casdec/scheme/bitpack/runtime_full_width.hpp"
+
+#define CASDEC_OP_FUSION_LIST_SLIM CASDEC_OP_FUSION_LIST_FLOAT
+#define CASDEC_DECOMPRESS_COLUMN_KERNEL_NAME decompressKernelFloat
+#define CASDEC_GET_COLUMN_LAUNCH_PLAN_NAME getColumnLaunchPlanFloat
+#define CASDEC_DECOMPRESS_COLUMN_FUNCTION_NAME decompressFloat
+
+#include "./decompress_column.cu"

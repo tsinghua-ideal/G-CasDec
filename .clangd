@@ -1,0 +1,26 @@
+CompileFlags:
+  Add:
+    - --cuda-gpu-arch=sm_120
+    - -std=c++20
+  Remove:
+    - -forward-unknown-to-host-compiler
+    - -arch=*
+    - -Xcompiler=*
+    - --expt-extended-lambda
+    - --expt-relaxed-constexpr
+    - -G
+    - --generate-line-info
+    - --ptxas-options*
+    - -rdc=*
+    - -fopenmp
+Diagnostics:
+  Suppress:
+    - module_odr_violation_function
+    - drv_omp_offload_target_missingbcruntime
+
+---
+
+If:
+  PathMatch: .*\.cuh
+CompileFlags:
+  Add: -xcuda

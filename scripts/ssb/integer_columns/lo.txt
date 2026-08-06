@@ -1,0 +1,9 @@
+custkey
+discount
+extendedprice
+orderdate
+partkey
+quantity
+revenue
+supplycost
+suppkey
