@@ -68,19 +68,22 @@ Run this script. You can also break it down and run the individual scripts.
 
 ```bibtex
 @article{zhuo2026gcasdec,
-  author    = {Zhuo, Yongqi and Zeng, Xinyu and Zhang, Huanchen and Gao, Mingyu},
-  title     = {G-CasDec: General Cascaded Decompression on GPUs},
-  year      = {2026},
+  author = {Zhuo, Yongqi and Zeng, Xinyu and Zhang, Huanchen and Gao, Mingyu},
+  title = {G-CasDec: General Cascaded Decompression on GPUs},
+  year = {2026},
+  issue_date = {September 2026},
   publisher = {Association for Computing Machinery},
-  address   = {New York, NY, USA},
-  volume    = {4},
-  number    = {4},
-  url       = {https://doi.org/10.1145/3837114},
-  doi       = {10.1145/3837114},
-  journal   = {Proc. ACM Manag. Data},
-  month     = {Sep},
+  address = {New York, NY, USA},
+  volume = {4},
+  number = {4},
+  url = {https://doi.org/10.1145/3837114},
+  doi = {10.1145/3837114},
+  abstract = {GPU-accelerated analytical query processing is often limited by both GPU device memory capacity and host-to-device data transfer time. Modern data compression techniques, such as cascaded lightweight compression, can mitigate these issues. However, existing designs all exhibit critical tradeoffs on compression ratios, decompression speed, and extensibility. They either apply aggressive compression without addressing execution irregularity, or maintain strictly aligned data layouts that sacrifice compressibility. Also, none of them provides an extensible way to easily add new schemes. To address these issues, we present G-CasDec, an optimized framework to enable efficient decompression on GPUs for general cascaded compression schemes. G-CasDec incorporates several key techniques, including aligned batching for aggressive compression of variable-length data yet with efficient decompression, shared memory reuse and register-level fusion to improve resource utilization, and a set of bytecode instructions to orchestrate a generic decompression flow. G-CasDec outperforms state-of-the-art designs with 2.8{\texttimes} higher compression ratios and 2.0{\texttimes} faster decompression, and is also extensible to arbitrary cascade schemes.},
+  journal = {Proc. ACM Manag. Data},
+  month = sep,
   articleno = {276},
-  numpages  = {26}
+  numpages = {26},
+  keywords = {gpu data compression, cascaded compression, gpu data analytics}
 }
 ```
 
